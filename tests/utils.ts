@@ -8,7 +8,6 @@ let classifier: any;
 
 export async function getClassifier() {
   if (!classifier) {
-    // ✅ Use "local://" without "./"
     classifier = await pipeline("text-classification", "Xenova/toxic-bert");
   }
   return classifier;
